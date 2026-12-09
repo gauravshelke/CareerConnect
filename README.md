@@ -1,5 +1,5 @@
 <<<<<<< HEAD
-# 🚀 CampusLaunch — AI-Powered Placement Preparation Platform
+# 🚀 CareerConnect — An Intelligent Job AI-Powered Placement Preparation Platform
 
 <div align="center">
 
@@ -449,13 +449,6 @@ Contributions are welcome! Here's how to get started:
 5. **Open** a Pull Request
 
 Please ensure your code follows the existing project style and includes appropriate documentation.
-
----
-
-## 👤 Author
-
-**Madhur Chavan**
-- GitHub: [@MagicalMadhur](https://github.com/MagicalMadhur)
 
 ---
 
