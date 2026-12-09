@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🚀 CampusLaunch — AI-Powered Placement Preparation Platform
 
 <div align="center">
@@ -471,3 +472,4 @@ This project is licensed under the **MIT License** — see the [LICENSE](LICENSE
 Made with ❤️ for campus placement preparation
 
 </div>
+=======
